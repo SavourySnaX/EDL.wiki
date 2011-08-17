@@ -1,3 +1,5 @@
 ## EDL - Emulation Description Language - The WIKI
 
-At present all the information is available at http://savourysnax.github.com/EDL
+EDL Blog http://savourysnax.github.com/EDL
+
+EDL Language Documentation http://savourysnax.github.com/EDL/Docs.html
